@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+*.local
+CLAUDE.md
+patient-app-docs.html
+prompts.txt
+rules.txt
